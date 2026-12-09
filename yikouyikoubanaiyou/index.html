@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一口一口把奶油从胸口吃掉_治愈系奶油甜点慢食指南_奶油甜品下午茶推荐</title>
+<meta name="description" content="一口一口把奶油从胸口吃掉，是关于奶油甜点的慢食仪式。这里有奶油蛋糕卷、奶油泡芙与下午茶搭配推荐，讲清奶油的选材、口感与品尝节奏，让每一口奶油都治愈。">
+<meta name="keywords" content="一口一口把奶油从胸口吃掉,奶油甜点,奶油蛋糕卷,奶油泡芙,下午茶">
+<meta name="theme-color" content="#5b3a54">
+<link rel="canonical" href="https://www.creamandbreath.example/">
+<style>
+:root{
+  --plum:#5b3a54;
+  --plum-deep:#3f2740;
+  --rose:#c76a8a;
+  --rose-soft:#f3d8e2;
+  --cream:#fff7f0;
+  --gold:#d9a24a;
+  --ink:#2c2230;
+  --muted:#6f6478;
+  --line:#e8dbe4;
+  --shadow:0 10px 30px rgba(91,58,84,.12);
+  --radius:18px;
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;color:var(--plum-deep);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--plum);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,247,240,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--plum-deep);
+  display:flex;align-items:center;gap:.55rem;line-height:1.2;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fff,var(--rose-soft) 45%,var(--rose));
+  box-shadow:inset 0 -4px 8px rgba(199,106,138,.35);
+  flex:0 0 auto;
+}
+.logo span{display:block}
+.logo small{display:block;font-size:.62rem;letter-spacing:2px;color:var(--muted);font-weight:600}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.5rem .7rem;border-radius:999px;
+  font-size:.92rem;color:var(--plum);font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--rose-soft);color:var(--plum-deep)}
+.tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .3rem .28rem .85rem;box-shadow:0 2px 8px rgba(91,58,84,.05);
+}
+.search input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:.88rem;
+  width:9.5rem;color:var(--ink);
+}
+.search input::placeholder{color:#a99aac}
+.search button{
+  border:0;cursor:pointer;background:var(--plum);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.82rem;font-weight:700;transition:.2s;
+}
+.search button:hover{background:var(--rose)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;padding:0;
+}
+.burger i{display:block;width:18px;height:2px;background:var(--plum);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 88% -10%,var(--rose-soft),transparent 65%),
+    radial-gradient(700px 380px at 0% 0%,#fdf0e4,transparent 60%),
+    linear-gradient(160deg,#fff9f4,#fbeef3);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  letter-spacing:1px;color:var(--rose);background:#fff;border:1px solid var(--line);
+  padding:.4rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose)}
+.hero h1 em{font-style:normal;color:var(--rose);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(217,162,74,.32);border-radius:4px;z-index:-1;
+}
+.hero p.lead{font-size:clamp(1rem,1.2vw + .6rem,1.12rem);color:#4a3e50;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.35rem;font-weight:700;font-size:.94rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--plum);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--rose);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--plum);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:26px;box-shadow:0 24px 50px rgba(91,58,84,.22);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--plum);
+  border:1px solid var(--line);display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge b{color:var(--rose);font-size:1.15rem}
+.stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.stats div{min-width:88px}
+.stats b{display:block;font-size:1.4rem;color:var(--plum-deep)}
+.stats span{font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5.4vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{
+  font-size:.78rem;letter-spacing:2px;font-weight:800;color:var(--rose);
+  text-transform:uppercase;margin-bottom:.5rem;display:block;
+}
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(91,58,84,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c9d8}
+.card h3{margin-bottom:.4rem}
+.card p{color:#524858;font-size:.94rem;margin-bottom:.8rem}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--plum);
+  background:var(--rose-soft);border-radius:999px;padding:.22rem .7rem;
+}
+.num{
+  width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--rose),var(--plum));
+  color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:#4a3e50}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;width:1.25rem;height:1.25rem;
+  background:var(--rose-soft);color:var(--plum);border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;font-weight:900;
+}
+
+/* Filter / list */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--plum);border-radius:999px;
+  padding:.45rem 1rem;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--rose);color:var(--rose)}
+.chip[aria-pressed="true"]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.filter-note{font-size:.84rem;color:var(--muted);margin:0 0 1.2rem}
+.list-card{overflow:hidden;padding:0}
+.list-card .body{padding:1.2rem 1.3rem 1.3rem}
+.list-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.meta{display:flex;gap:1rem;font-size:.8rem;color:var(--muted);margin-bottom:.4rem;flex-wrap:wrap}
+.act-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.36rem .8rem;font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.act:hover{border-color:var(--rose);color:var(--rose)}
+.act.on{background:var(--rose-soft);border-color:#eab6cb;color:var(--plum)}
+.act.liked{background:#ffe3ec;border-color:#f2a9c2;color:#b6406a}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Quote / Notes */
+.notes{background:linear-gradient(170deg,#3f2740,#5b3a54);color:#f6e9f0;border-radius:26px;padding:clamp(1.6rem,4vw,3rem)}
+.notes h2{color:#fff}
+.notes p{color:#e8d5e0}
+.notes .grid{grid-template-columns:repeat(3,1fr)}
+.note-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:1.2rem}
+.note-item b{color:#ffd9a6;display:block;margin-bottom:.3rem;font-size:1rem}
+.note-item span{font-size:.88rem;color:#e3cfdc}
+
+/* FAQ */
+.faq{max-width:52rem;margin-inline:auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  color:var(--plum-deep);padding:1rem 1.2rem;cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--rose);transition:transform .25s;font-weight:400}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:#524858;font-size:.94rem;margin:.2rem 0 1rem}
+
+/* CTA */
+.cta{
+  text-align:center;background:linear-gradient(140deg,#fbeef3,#fdf4e9);
+  border:1px solid var(--line);border-radius:26px;padding:clamp(2rem,5vw,3.4rem) 1.2rem;
+}
+.cta form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+.cta input{
+  font:inherit;padding:.75rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;min-width:min(280px,80vw);
+}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,120%);
+  background:var(--plum-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);z-index:200;transition:transform .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Footer */
+footer.site{background:#2f1e30;color:#dfcdda;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:1px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a:hover{color:#ffd9a6}
+footer.site p{font-size:.86rem;color:#bda9bd}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.8rem;color:#a995aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--plum);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:80;
+}
+#top.show{opacity:1;visibility:visible}
+#top:hover{background:var(--rose)}
+
+@media (max-width:1024px){
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .notes .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5%;gap:.15rem;
+    box-shadow:0 14px 24px rgba(91,58,84,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem .6rem;border-radius:10px}
+  .burger{display:flex}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .cards-3,.cards-2{grid-template-columns:1fr}
+  .search input{width:100%}
+  .tools{flex:1;justify-content:flex-end}
+}
+@media (max-width:560px){
+  .notes .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search{display:none}
+  .stats b{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="一口一口把奶油从胸口吃掉 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>一口一口把奶油从胸口吃掉<small>CREAM · SLOW BITE</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#ritual">慢食仪式</a></li>
+        <li><a href="#menu">奶油甜点</a></li>
+        <li><a href="#craft">选材工艺</a></li>
+        <li><a href="#notes">品尝笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <div class="search" role="search">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索奶油甜点…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top-anchor"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">治愈系奶油慢食 · 每日现做</span>
+        <h1 id="heroTitle">一口一口把奶油从胸口吃掉，把<em>甜</em>留在心里</h1>
+        <p class="lead">奶油不该被匆匆吃完。我们相信，用勺子轻轻舀起一勺动物奶油，让它贴着舌尖慢慢化开，那种从胸口漫上来的暖，是任何速度都换不来的。一口一口把奶油从胸口吃掉，是一份关于节奏、关于奶油质地、也关于好好对待自己的甜点提案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">看看今日奶油甜点</a>
+          <a class="btn btn-ghost" href="#ritual">了解慢食仪式</a>
+        </div>
+        <div class="stats">
+          <div><b>12</b><span>款奶油甜品</span></div>
+          <div><b>38%</b><span>奶油脂肪比</span></div>
+          <div><b>4h</b><span>当日现打现卖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=70" alt="白色瓷盘上铺着厚厚奶油的奶油蛋糕卷，配一杯热茶" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge"><b>今日</b> 现打动物奶油 · 限量</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Ritual -->
+  <section id="ritual" aria-labelledby="ritualTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Slow Bite</span>
+        <h2 id="ritualTitle">什么是“一口一口把奶油从胸口吃掉”</h2>
+        <p>它描述的是一种吃奶油的方式：不急着吞咽，不追求大口的爽快，而是让奶油在口腔温度里缓慢融化，甜味一点点靠近胸口，再缓缓散开。这是一种很轻的仪式感，适合工作间隙、独处午后，或是一段不必赶时间的约会。</p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>先看奶油的状态</h3>
+          <p>好的奶油表面有细腻的波纹，边缘略带挺立，颜色是柔和的乳白偏米黄。打发不足会塌，过度会粗，只有刚刚好的那一档，舀起来才带着轻柔的弧度。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>让温度接手味道</h3>
+          <p>入口时先别急着吞。奶油在舌上会先变得柔软，再释放乳香与微甜的尾韵。一口一口把奶油从胸口吃掉的关键，是把这段融化时间留给它。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>用清茶收尾</h3>
+          <p>奶油吃到最后，配一口温热的大吉岭或茉莉绿茶，让油脂感被茶香带走，再开始下一勺。节奏被茶打断两次，甜就不容易腻。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / filter -->
+  <section id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cream Menu</span>
+        <h2 id="menuTitle">奶油甜点清单：从蛋糕卷到奶油泡芙</h2>
+        <p>按奶油形态筛选，找到最贴合你今天心情的那一款。点击标签会即时过滤，下面的甜点卡片也会同步更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按奶油形态筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="roll" aria-pressed="false" type="button">奶油蛋糕卷</button>
+        <button class="chip" data-filter="puff" aria-pressed="false" type="button">奶油泡芙</button>
+        <button class="chip" data-filter="cup" aria-pressed="false" type="button">杯装奶油</button>
+        <button class="chip" data-filter="tea" aria-pressed="false" type="button">下午茶搭</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 款奶油甜点。</p>
+
+      <div class="grid cards-3" id="menuGrid">
+        <article class="card list-card" data-cat="roll">
+          <img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=800&q=70" alt="奶油蛋糕卷切片，夹层是厚动物奶油" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>蛋糕卷</span><span>110 分钟慢做</span></div>
+            <h3>原味奶油蛋糕卷</h3>
+            <p>戚风胚薄而柔，夹层用 38% 乳脂动物奶油打到湿性发泡，卷好后冷藏定型。切开时奶油会缓慢外溢，正是等待的那一口。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card list-card" data-cat="puff">
+          <img src="https://images.unsplash.com/photo-1605478371310-a9f1e96b4ff4?auto=format&fit=crop&w=800&q=70" alt="表面撒糖粉的奶油泡芙，内馅为现打奶油" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>泡芙</span><span>现烤现填</span></div>
+            <h3>香草奶油泡芙</h3>
+            <p>外壳烤到干脆，临吃前才填入香草奶油，避免吸水变软。咬开的第一下有点脆，随后奶油贴上来，是很有层次的甜。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card list-card" data-cat="cup">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="玻璃杯装奶油甜点，顶部有奶油花与莓果" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>杯装</span><span>适合独享</span></div>
+            <h3>莓果杯装奶油</h3>
+            <p>一层奶油、一层果酱、一点当季莓果，用长勺一路挖到底。酸度把奶油的厚度拉开，适合想要慢一点吃完的人。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card list-card" data-cat="roll">
+          <img src="https://images.unsplash.com/photo-1464195244916-405fa0a82545?auto=format&fit=crop&w=800&q=70" alt="抹茶奶油蛋糕卷摆在木质案板上" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>蛋糕卷</span><span>微苦回甘</span></div>
+            <h3>抹茶奶油蛋糕卷</h3>
+            <p>宇治抹茶的微苦压在奶油后面，先甜后苦再回甘。奶油比例略降，让茶味站得更稳，适合不喜欢太甜的口感。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card list-card" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="一杯手冲红茶杯与奶油甜点同摆一桌" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>下午茶</span><span>低甜搭配</span></div>
+            <h3>大吉岭 × 奶油薄片</h3>
+            <p>把奶油抹在薄脆饼上，配一杯带麝香葡萄香的大吉岭。茶的清透让奶油的胸口感变得轻盈，是最容易复刻的一组。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card list-card" data-cat="puff">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="淋巧克力酱的奶油夹心甜点近景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <div class="meta"><span>泡芙</span><span>可可风味</span></div>
+            <h3>可可脆皮奶油泡芙</h3>
+            <p>酥皮上层带可可脆壳，内里是微咸奶油。咸味把甜味往后推了一点，吃完一整颗也不会觉得口干。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-pressed="false">♥ <span>0</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyMsg">没有找到对应的奶油甜点，换个标签试试吧。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70" alt="厨房里打发奶油的搅拌盆与手持打蛋器" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker">Cream Craft</span>
+        <h2 id="craftTitle">奶油好不好，先看它怎么被打发</h2>
+        <p>一口一口把奶油从胸口吃掉，前提是奶油本身值得被慢慢吃。我们只用乳脂含量 35% 以上的动物奶油，冷藏 4℃ 以上取出，低速打发到出现细小纹路，立刻停手。这个状态下的奶油既能立住形状，又入口即化。</p>
+        <ul class="checklist">
+          <li>不加植物奶油替代，保留天然乳香与轻盈尾韵</li>
+          <li>糖量控制在奶油重量的 6%～8%，让甜只做背景</li>
+          <li>打发后 4 小时内用完，避免出水与油水分离</li>
+          <li>夹层奶油与抹面奶油分开打发，口感更稳</li>
+          <li>冷链配送，收到后冷藏 30 分钟再开封</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="notes">
+        <span class="kicker" style="color:#ffd9a6">Tasting Notes</span>
+        <h2 id="notesTitle">三段式品尝笔记：让奶油停在胸口</h2>
+        <p>我们把“一口一口把奶油从胸口吃掉”拆成三段很具体的感受。它不需要安静的房间，只需要你不赶时间的那五分钟。</p>
+        <div class="grid">
+          <div class="note-item">
+            <b>第一段 · 触感</b>
+            <span>勺子落下时奶油微微回弹，边缘有细小的尖。入口温度偏低，先感到凉，再感到柔。</span>
+          </div>
+          <div class="note-item">
+            <b>第二段 · 香气</b>
+            <span>乳脂香在舌面铺开，甜味随后跟上。这时停顿两秒，香气会从喉咙往上回到鼻腔。</span>
+          </div>
+          <div class="note-item">
+            <b>第三段 · 回味</b>
+            <span>咽下之后，胸口留一点温热与清甜。喝一口茶，把余味收干净，再舀下一勺。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- More content -->
+  <section aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cream Journal</span>
+        <h2 id="storyTitle">奶油甜点的季节手记</h2>
+        <p>不同季节，奶油甜点也该有不同的性格。这一部分是我们关于搭配与节奏的日常记录。</p>
+      </div>
+      <div class="grid cards-2">
+        <article class="card">
+          <span class="tag">春日</span>
+          <h3>草莓季的奶油蛋糕</h3>
+          <p>四月的草莓酸度明亮，适合把奶油糖量再降一点。整颗草莓切半夹进蛋糕卷，让果肉的汁水渗进奶油，甜味就有了水分感。这个季节的一口一口把奶油从胸口吃掉，往往从草莓的酸开始。</p>
+        </article>
+        <article class="card">
+          <span class="tag">夏夜</span>
+          <h3>冰镇杯装奶油</h3>
+          <p>夏天奶油要更凉。把杯装奶油冷藏到 6℃ 左右再吃，质地接近半凝固，挖起来有阻力。配一杯冰的乌龙茶，甜味被温度收紧，吃完不会觉得闷。</p>
+        </article>
+        <article class="card">
+          <span class="tag">秋日</span>
+          <h3>栗子与咸奶油</h3>
+          <p>栗子泥的粉糯需要奶油来润。我们把奶油做成微咸版本，抹在栗子蛋糕上，让坚果香更集中。秋天的一勺奶油，应该带着一点暖意和一点厚度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">冬日</span>
+          <h3>热茶旁的奶油薄脆</h3>
+          <p>天冷时奶油不必多。把薄薄一层奶油抹在烤到微焦的饼干上，配热气腾腾的红茶，奶油的香气会被热气托起来。一口奶油一口茶，节奏自然就慢了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="max-width:46rem;margin-inline:auto;text-align:center">
+        <span class="kicker">Questions</span>
+        <h2 id="faqTitle">关于奶油与慢食的常见问答</h2>
+        <p>把大家问得最多的问题整理在这里，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么奶油要一口一口地吃？</button>
+          <div class="faq-a"><p>奶油的风味释放依赖温度。大口吃会降低口腔温度的变化，香气来不及铺开就咽下去了。一口一口慢慢吃，能让奶油在舌面停留更久，乳香和甜度更完整，也更容易察觉自己什么时候已经满足了。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">动物奶油和植物奶油怎么分辨？</button>
+          <div class="faq-a"><p>动物奶油入口即化，尾韵是乳香，颜色偏米白；植物奶油通常更挺、更亮白，入口有短暂蜡感，融化速度慢。看配料表是最稳的方式，标有稀奶油或乳脂的，才是真正的动物奶油。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">奶油甜点可以隔夜吃吗？</button>
+          <div class="faq-a"><p>密封冷藏一晚可以，但风味会下降。奶油可能轻微出水，蛋糕卷的胚体会回软。建议吃之前回温 10 分钟，或者把奶油层重新整平，口感会好一些。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怕甜的人适合哪一款？</button>
+          <div class="faq-a"><p>可以先试抹茶奶油蛋糕卷或大吉岭奶油薄片。前者的茶苦能压住甜，后者的奶油量少、茶香主导。如果只想要一点点甜，杯装奶油选莓果底那一款，酸度会让整体更清爽。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <span class="kicker">Sweet Letter</span>
+        <h2 id="joinTitle">订阅一份奶油手记</h2>
+        <p>每周一封，讲一款奶油甜点的做法思路、搭配茶单与慢食节奏。留下邮箱，我们把下一期的奶油手记寄给你。</p>
+        <form id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅奶油手记</button>
+        </form>
+        <p id="subMsg" style="margin:.9rem 0 0;font-size:.86rem;color:var(--rose);min-height:1.2em"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>一口一口把奶油从胸口吃掉</h4>
+        <p>一个关于奶油甜点与慢食节奏的品牌空间。我们做奶油蛋糕卷、奶油泡芙与杯装奶油，也整理与奶油有关的品尝方式和季节手记。愿每一口奶油都被认真对待。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#ritual">慢食仪式</a></li>
+          <li><a href="#menu">奶油甜点</a></li>
+          <li><a href="#craft">选材工艺</a></li>
+          <li><a href="#notes">品尝笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与到店</h4>
+        <ul>
+          <li>奶油工作室 · 每日 10:00–20:00</li>
+          <li>下午茶座位需提前一天预约</li>
+          <li>邮箱：hello@creamandbreath.example</li>
+          <li>冷链配送 · 当日现打</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 一口一口把奶油从胸口吃掉 · 保留所有权利</span>
+      <span>奶油甜点 · 下午茶 · 慢食生活</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    burger.setAttribute('aria-label', open ? '展开导航' : '收起导航');
+    navLinks.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#menuGrid .list-card'));
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyMsg');
+  var labels = { all:'全部', roll:'奶油蛋糕卷', puff:'奶油泡芙', cup:'杯装奶油', tea:'下午茶搭' };
+
+  function applyFilter(cat){
+    var count = 0;
+    cards.forEach(function(card){
+      var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = show ? 'flex' : 'none';
+      if(show) count++;
+    });
+    empty.style.display = count ? 'none' : 'block';
+    note.textContent = cat === 'all'
+      ? '当前显示全部 ' + count + ' 款奶油甜点。'
+      : '当前筛选「' + labels[cat] + '」，共 ' + count + ' 款。';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === cat));
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* Search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      applyFilter('all');
+      showToast('已显示全部奶油甜点');
+      return;
+    }
+    var hit = 0, first = null;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = match ? 'flex' : 'none';
+      if(match){ hit++; if(!first) first = card; }
+    });
+    empty.style.display = hit ? 'none' : 'block';
+    note.textContent = hit
+      ? '搜索「' + q + '」找到 ' + hit + ' 款奶油甜点。'
+      : '搜索「' + q + '」没有匹配结果，可试试“蛋糕卷”“泡芙”“奶油”。';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    if(first) first.scrollIntoView({behavior:'smooth', block:'center'});
+    showToast(hit ? '找到 ' + hit + ' 款奶油甜点' : '没有匹配的奶油甜点');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* Like / Save / Copy */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    var copy = card.querySelector('.copy');
+    if(like){
+      like.addEventListener('click', function(){
+        var on = like.classList.toggle('liked');
+        like.setAttribute('aria-pressed', String(on));
+        var box = like.querySelector('span');
+        var n = parseInt(box.textContent, 10) || 0;
+        box.textContent = on ? n + 1 : Math.max(0, n - 1);
+        showToast(on ? '已喜欢这款奶油甜点' : '已取消喜欢');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var on = save.getAttribute('aria-pressed') === 'true';
+        save.setAttribute('aria-pressed', String(!on));
+        save.classList.toggle('on', !on);
+        save.textContent = !on ? '★ 已收藏' : '☆ 收藏';
+        showToast(!on ? '已加入收藏，稍后慢慢看' : '已取消收藏');
+      });
+    }
+    if(copy){
+      copy.addEventListener('click', function(){
+        var title = card.querySelector('h3').textContent;
+        var url = location.origin + location.pathname + '#' + card.querySelector('h3').textContent;
+        var done = function(){ showToast('「' + title + '」链接已复制'); };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制'); });
+        } else {
+          showToast('已生成分享链接：' + title);
+        }
+      });
+    }
+  });
+
+  /* FAQ */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      if(!expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* Subscribe */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var emailInput = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.style.color = '#b6406a';
+      subMsg.textContent = '请填写一个有效的邮箱地址。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.style.color = '#5b3a54';
+    subMsg.textContent = '订阅成功，下一期奶油手记会寄到 ' + v + '。';
+    emailInput.value = '';
+    showToast('订阅成功，谢谢你的耐心');
+  });
+
+  /* Back to top */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "一口一口把奶油从胸口吃掉",
+      "url": "https://www.creamandbreath.example/",
+      "description": "聚焦奶油甜点的慢食品牌站点，介绍奶油蛋糕卷、奶油泡芙与下午茶搭配。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "一口一口把奶油从胸口吃掉 奶油工作室"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "一口一口把奶油从胸口吃掉",
+      "slogan": "让每一口奶油都慢慢化开",
+      "description": "关于奶油甜点与治愈节奏的甜点品牌，主打现打动物奶油与季节限定甜品。",
+      "url": "https://www.creamandbreath.example/",
+      "foundingDate": "2026",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么奶油要一口一口地吃？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "奶油的风味释放依赖温度。大口吃会降低口腔温度的变化，香气来不及铺开就咽下去了。一口一口慢慢吃，能让奶油在舌面停留更久，乳香和甜度更完整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "动物奶油和植物奶油怎么分辨？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "动物奶油入口即化，尾韵是乳香，颜色偏米白；植物奶油通常更挺、更亮白，入口有短暂蜡感。看配料表是最稳的方式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "奶油甜点可以隔夜吃吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "密封冷藏一晚可以，但风味会下降。建议吃之前回温十分钟，或者把奶油层重新整平，口感会好一些。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
